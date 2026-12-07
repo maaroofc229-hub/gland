@@ -15,12 +15,12 @@ also copy it anywhere and run it as a script. `pre-push` and `git-sync` are bash
 ## Install
 
 ```bash
-uv tool install "gland[completion] @ git+https://github.com/maaroofunbxd/gland"   # or: pip install git+https://...
+uv tool install "gland[completion] @ git+https://github.com/maaroofc229-hub/gland"   # or: pip install git+https://...
 ```
 
 That puts `gland`, `git-sync` (so `git sync` works) and `gland-git-dir` on PATH. Python 3.9 or newer, git and bash.
 The `completion` extra adds argcomplete (`eval "$(register-python-argcomplete gland)"`). As a dependency:
-`gland @ git+https://github.com/maaroofunbxd/gland@v0.1.1`.
+`gland @ git+https://github.com/maaroofc229-hub/gland@v0.1.1`.
 
 The hook is a link in your global hooks folder, so it runs in every clone that doesn't set its own
 `core.hooksPath`:
